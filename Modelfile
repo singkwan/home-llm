@@ -1,0 +1,3 @@
+FROM /home/singkwan/home_llm/models/Qwopus-GLM-18B-Healed-Q4_K_M.gguf
+PARAMETER num_ctx 65536
+PARAMETER num_gpu 99

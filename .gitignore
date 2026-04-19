@@ -1,0 +1,12 @@
+# Large artifacts — never commit
+models/
+llama.cpp/
+
+# Runtime state
+*.log
+*.pid
+*.lock
+
+# Local Claude Code state (keep shared skills, drop per-machine settings)
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
